@@ -1,6 +1,6 @@
 Welcome to the clickbrain wiki!
 
-## Header 2 ##
+## Header very ##
 This is some text. 
 * and a bullet please
 * and another
