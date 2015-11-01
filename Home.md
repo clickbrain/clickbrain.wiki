@@ -7,3 +7,4 @@ This is some text.
 
 ### Text to edit
 
+What about a [[link]]?
